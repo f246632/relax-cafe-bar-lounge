@@ -1,0 +1,24 @@
+{
+  "google_rating": "4.5/5",
+  "total_reviews": "34",
+  "reviews": [
+    {
+      "author": "Marina S.",
+      "rating": 5,
+      "text": "Gemütliche Atmosphäre und freundliches Personal. Der perfekte Ort zum Entspannen nach einem langen Tag in Berlin.",
+      "date": "März 2024"
+    },
+    {
+      "author": "Thomas K.",
+      "rating": 4,
+      "text": "Tolle Bierauswahl und entspannte Lounge-Atmosphäre. Die Spiele machen den Besuch noch unterhaltsamer!",
+      "date": "Februar 2024"
+    },
+    {
+      "author": "Lisa M.",
+      "rating": 5,
+      "text": "Mein Lieblings-Spot in Neukölln! Authentische Berliner Bar-Kultur mit einer großen Auswahl an Getränken.",
+      "date": "Januar 2024"
+    }
+  ]
+}

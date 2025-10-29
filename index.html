@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Relax Cafe-Bar-Lounge - Ihre gemütliche Bar in Berlin Neukölln. Große Bierauswahl, Cocktails, entspannte Atmosphäre und Spiele.">
+    <meta name="keywords" content="Bar Berlin, Cafe Neukölln, Lounge Berlin, Craft Beer, Cocktails, Saalestraße">
+    <meta name="author" content="Relax Cafe-Bar-Lounge">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Relax Cafe-Bar-Lounge | Berlin Neukölln">
+    <meta property="og:description" content="Gemütliche Bar mit großer Bierauswahl, Cocktails und entspannter Atmosphäre in Berlin Neukölln">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="./images/downloaded/hero-1.jpg">
+
+    <!-- Schema.org Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BarOrPub",
+      "name": "Relax Cafe-Bar-Lounge",
+      "image": "./images/downloaded/hero-1.jpg",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Saalestraße 30",
+        "addressLocality": "Berlin",
+        "postalCode": "12055",
+        "addressCountry": "DE"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.5",
+        "reviewCount": "34"
+      },
+      "priceRange": "$$",
+      "servesCuisine": "Drinks & Bar Food",
+      "amenityFeature": [
+        { "@type": "LocationFeatureSpecification", "name": "Beer Garden" },
+        { "@type": "LocationFeatureSpecification", "name": "Games Available" }
+      ]
+    }
+    </script>
+
+    <title>Relax Cafe-Bar-Lounge | Gemütliche Bar in Berlin Neukölln</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>Relax</h1>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">Über Uns</a></li>
+                <li><a href="#menu" class="nav-link">Getränke</a></li>
+                <li><a href="#gallery" class="nav-link">Galerie</a></li>
+                <li><a href="#reviews" class="nav-link">Bewertungen</a></li>
+                <li><a href="#location" class="nav-link">Anfahrt</a></li>
+                <li><a href="#contact" class="nav-link btn-primary">Kontakt</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-image" style="background-image: url('./images/downloaded/hero-1.jpg');"></div>
+        <div class="hero-content">
+            <h1 class="hero-title animate-fade-in">Relax Cafe-Bar-Lounge</h1>
+            <p class="hero-subtitle animate-fade-in-delay">Dein Ort zum Entspannen in Berlin Neukölln</p>
+            <div class="hero-buttons animate-fade-in-delay-2">
+                <a href="#menu" class="btn btn-primary">Unsere Getränke</a>
+                <a href="#location" class="btn btn-secondary">Anfahrt</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Willkommen im Relax</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Authentische Berliner Bar-Kultur</h3>
+                    <p>
+                        Im Herzen von Neukölln gelegen, ist das Relax Cafe-Bar-Lounge dein perfekter Rückzugsort
+                        nach einem langen Tag in der Hauptstadt. Wir bieten eine entspannte, gemütliche Atmosphäre,
+                        in der du dich wie zu Hause fühlen kannst.
+                    </p>
+                    <p>
+                        Als authentische Nachbarschafts-Bar verbinden wir klassische Berliner Kneipentradition
+                        mit modernem Lounge-Flair. Ob du ein kühles Bier nach Feierabend genießen, bei einem
+                        Cocktail mit Freunden entspannen oder bei unseren Spielen einen unterhaltsamen Abend
+                        verbringen möchtest - bei uns bist du genau richtig.
+                    </p>
+                    <div class="features-grid">
+                        <div class="feature-item">
+                            <div class="feature-icon">🍺</div>
+                            <h4>Große Bierauswahl</h4>
+                            <p>Von klassischen Berliner Bieren bis zu internationalen Craft-Spezialitäten</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🎮</div>
+                            <h4>Bar-Spiele</h4>
+                            <p>Darts, Tischkicker und mehr für gesellige Abende</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🍸</div>
+                            <h4>Cocktails & Spirits</h4>
+                            <p>Klassische Cocktails und Happy Hour Specials</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">😌</div>
+                            <h4>Entspannte Atmosphäre</h4>
+                            <p>Gemütliche Lounge zum Verweilen und Genießen</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="./images/downloaded/gallery-1.jpg" alt="Relax Cafe-Bar-Lounge Interior" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu section" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Unsere Getränke & Snacks</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Von erfrischendem Bier bis zu kreativen Cocktails</p>
+            </div>
+
+            <div class="menu-tabs">
+                <button class="menu-tab active" data-category="beer">Bier</button>
+                <button class="menu-tab" data-category="cocktails">Cocktails</button>
+                <button class="menu-tab" data-category="wine">Wein</button>
+                <button class="menu-tab" data-category="spirits">Spirituosen</button>
+                <button class="menu-tab" data-category="soft">Alkoholfrei</button>
+                <button class="menu-tab" data-category="food">Snacks</button>
+            </div>
+
+            <div class="menu-content">
+                <!-- Beer Menu -->
+                <div class="menu-category active" id="beer">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Berliner Pilsner</h4>
+                                <span class="price">3.50€</span>
+                            </div>
+                            <p>Klassisches Berliner Bier</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Weizenbier</h4>
+                                <span class="price">4.00€</span>
+                            </div>
+                            <p>Erfrischendes Weißbier</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Craft Beer Selection</h4>
+                                <span class="price">5.00€</span>
+                            </div>
+                            <p>Wechselnde Craft-Biere aus lokalen Brauereien</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cocktails Menu -->
+                <div class="menu-category" id="cocktails">
+                    <div class="happy-hour-banner">
+                        <span class="banner-icon">🎉</span>
+                        <div class="banner-text">
+                            <strong>Happy Hour</strong>
+                            <span>17:00 - 19:00 Uhr | Alle Cocktails -20%</span>
+                        </div>
+                    </div>
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Mojito</h4>
+                                <span class="price">7.50€</span>
+                            </div>
+                            <p>Klassischer Minz-Cocktail mit weißem Rum</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Aperol Spritz</h4>
+                                <span class="price">7.00€</span>
+                            </div>
+                            <p>Italienischer Sommer-Klassiker</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Moscow Mule</h4>
+                                <span class="price">8.00€</span>
+                            </div>
+                            <p>Vodka, Ginger Beer, frische Limette</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Wine Menu -->
+                <div class="menu-category" id="wine">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Rotwein</h4>
+                                <span class="price">4.50€</span>
+                            </div>
+                            <p>Glas Rotwein (0.2L)</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Weißwein</h4>
+                                <span class="price">4.50€</span>
+                            </div>
+                            <p>Glas Weißwein (0.2L)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Spirits Menu -->
+                <div class="menu-category" id="spirits">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Vodka</h4>
+                                <span class="price">5.00€</span>
+                            </div>
+                            <p>Premium Vodka (4cl)</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Whiskey</h4>
+                                <span class="price">6.00€</span>
+                            </div>
+                            <p>Single Malt (4cl)</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Gin</h4>
+                                <span class="price">5.50€</span>
+                            </div>
+                            <p>Craft Gin (4cl)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soft Drinks Menu -->
+                <div class="menu-category" id="soft">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Cola / Fanta / Sprite</h4>
+                                <span class="price">2.50€</span>
+                            </div>
+                            <p>0.3L</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Säfte</h4>
+                                <span class="price">2.50€</span>
+                            </div>
+                            <p>Verschiedene Sorten (0.3L)</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Wasser</h4>
+                                <span class="price">2.00€</span>
+                            </div>
+                            <p>Still oder sprudelnd (0.3L)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Food Menu -->
+                <div class="menu-category" id="food">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Chips</h4>
+                                <span class="price">2.50€</span>
+                            </div>
+                            <p>Verschiedene Sorten</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Nüsse Mix</h4>
+                                <span class="price">3.00€</span>
+                            </div>
+                            <p>Gesalzene Nüsse</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Oliven</h4>
+                                <span class="price">3.50€</span>
+                            </div>
+                            <p>Marinierte Oliven</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Bruschetta</h4>
+                                <span class="price">5.50€</span>
+                            </div>
+                            <p>Mit Tomaten und frischem Basilikum</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Käseplatte</h4>
+                                <span class="price">8.00€</span>
+                            </div>
+                            <p>Auswahl an deutschen und internationalen Käsesorten</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Laugenbrezel</h4>
+                                <span class="price">3.50€</span>
+                            </div>
+                            <p>Frische Brezel mit Butter</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery section" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Impressionen</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Entdecke die Atmosphäre unserer Bar</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-image="./images/downloaded/gallery-1.jpg">
+                    <img src="./images/downloaded/gallery-1.jpg" alt="Relax Lounge Interior" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="./images/downloaded/gallery-2.jpg">
+                    <img src="./images/downloaded/gallery-2.jpg" alt="Bar Atmosphere" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="./images/downloaded/gallery-3.jpg">
+                    <img src="./images/downloaded/gallery-3.jpg" alt="Drinks Selection" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="./images/downloaded/gallery-4.jpg">
+                    <img src="./images/downloaded/gallery-4.jpg" alt="Lounge Area" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="./images/downloaded/gallery-5.jpg">
+                    <img src="./images/downloaded/gallery-5.jpg" alt="Bar Counter" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="./images/downloaded/gallery-6.jpg">
+                    <img src="./images/downloaded/gallery-6.jpg" alt="Evening Atmosphere" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="./images/downloaded/gallery-7.jpg">
+                    <img src="./images/downloaded/gallery-7.jpg" alt="Interior Design" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="./images/downloaded/gallery-8.jpg">
+                    <img src="./images/downloaded/gallery-8.jpg" alt="Seating Area" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="./images/downloaded/gallery-9.jpg">
+                    <img src="./images/downloaded/gallery-9.jpg" alt="Games Area" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose">&times;</button>
+        <button class="lightbox-nav lightbox-prev" id="lightboxPrev">&#8249;</button>
+        <button class="lightbox-nav lightbox-next" id="lightboxNext">&#8250;</button>
+        <img src="" alt="Gallery Image" id="lightboxImage">
+    </div>
+
+    <!-- Reviews Section -->
+    <section class="reviews section" id="reviews">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Was unsere Gäste sagen</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="reviews-rating">
+                <div class="rating-score">
+                    <span class="rating-number">4.5</span>
+                    <div class="rating-stars">★★★★★</div>
+                    <p class="rating-count">Basierend auf 34 Bewertungen</p>
+                </div>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Gemütliche Atmosphäre und freundliches Personal. Der perfekte Ort zum Entspannen nach einem langen Tag in Berlin."</p>
+                    <div class="review-author">
+                        <strong>Marina S.</strong>
+                        <span>März 2024</span>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★☆</div>
+                    <p class="review-text">"Tolle Bierauswahl und entspannte Lounge-Atmosphäre. Die Spiele machen den Besuch noch unterhaltsamer!"</p>
+                    <div class="review-author">
+                        <strong>Thomas K.</strong>
+                        <span>Februar 2024</span>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Mein Lieblings-Spot in Neukölln! Authentische Berliner Bar-Kultur mit einer großen Auswahl an Getränken."</p>
+                    <div class="review-author">
+                        <strong>Lisa M.</strong>
+                        <span>Januar 2024</span>
+                    </div>
+                </div>
+            </div>
+            <div class="review-cta">
+                <a href="https://www.google.com/maps/search/?api=1&query=Relax%20Cafe-Bar-Lounge&query_place_id=ChIJ0y3dXnNPqEcRAEbKuFkw6NU" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Mehr Bewertungen auf Google</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="location section" id="location">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Besuche Uns</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="location-content">
+                <div class="location-info">
+                    <div class="info-card">
+                        <div class="info-icon">📍</div>
+                        <div class="info-text">
+                            <h4>Adresse</h4>
+                            <p>Saalestraße 30<br>12055 Berlin<br>Deutschland</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">🚇</div>
+                        <div class="info-text">
+                            <h4>Öffentliche Verkehrsmittel</h4>
+                            <p>U-Bahn: U7 Rathaus Neukölln<br>
+                            Bus: M41, 171<br>
+                            5 Minuten zu Fuß vom Bahnhof</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">🅿️</div>
+                        <div class="info-text">
+                            <h4>Parken</h4>
+                            <p>Straßenparkplätze in der Umgebung<br>
+                            Parkhaus in 300m Entfernung</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">🕐</div>
+                        <div class="info-text">
+                            <h4>Öffnungszeiten</h4>
+                            <p>Mo - Do: 17:00 - 01:00<br>
+                            Fr - Sa: 17:00 - 03:00<br>
+                            Sonntag: 15:00 - 00:00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="location-map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2429.5!2d13.4357!3d52.4724!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47a84f734fdd2dd3%3A0xd5e830596cb84600!2sSaalestra%C3%9Fe%2030%2C%2012055%20Berlin!5e0!3m2!1sde!2sde!4v1234567890"
+                        width="100%"
+                        height="450"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Kontakt</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Wir freuen uns auf deinen Besuch!</h3>
+                    <p>Hast du Fragen oder möchtest einen Tisch für eine größere Gruppe reservieren? Kontaktiere uns einfach!</p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <div>
+                                <strong>Telefon</strong>
+                                <p>Saalestraße 30</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <div>
+                                <strong>Adresse</strong>
+                                <p>Saalestraße 30, 12055 Berlin</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <h4>Folge uns</h4>
+                        <div class="social-icons">
+                            <a href="https://www.facebook.com/p/Café-Cocktailbar-Relax-2-100066772620610/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                                <svg viewBox="0 0 24 24" width="24" height="24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                            </a>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Relax%20Cafe-Bar-Lounge&query_place_id=ChIJ0y3dXnNPqEcRAEbKuFkw6NU" target="_blank" rel="noopener noreferrer" aria-label="Google Maps">
+                                <svg viewBox="0 0 24 24" width="24" height="24"><path d="M12 0C7.31 0 3.5 3.81 3.5 8.5c0 6.86 8.5 15.5 8.5 15.5s8.5-8.64 8.5-15.5C20.5 3.81 16.69 0 12 0zm0 11.56c-1.69 0-3.06-1.37-3.06-3.06S10.31 5.44 12 5.44s3.06 1.37 3.06 3.06-1.37 3.06-3.06 3.06z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-Mail *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Telefon</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Nachricht *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Nachricht senden</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Relax Cafe-Bar-Lounge</h3>
+                    <p>Deine gemütliche Bar im Herzen von Berlin Neukölln</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontakt</h4>
+                    <p>Saalestraße 30<br>12055 Berlin</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Öffnungszeiten</h4>
+                    <p>Mo-Do: 17:00-01:00<br>Fr-Sa: 17:00-03:00<br>So: 15:00-00:00</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Relax Cafe-Bar-Lounge. Alle Rechte vorbehalten.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="./js/main.js"></script>
+    <script src="./js/gallery.js"></script>
+</body>
+</html>

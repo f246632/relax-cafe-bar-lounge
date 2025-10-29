@@ -1,0 +1,46 @@
+{
+  "drinks": {
+    "beer": [
+      { "name": "Berliner Pilsner", "price": "3.50€", "description": "Klassisches Berliner Bier" },
+      { "name": "Weizenbier", "price": "4.00€", "description": "Erfrischendes Weißbier" },
+      { "name": "Craft Beer Selection", "price": "5.00€", "description": "Wechselnde Craft-Biere" }
+    ],
+    "wine": [
+      { "name": "Rotwein", "price": "4.50€", "description": "Glas Rotwein" },
+      { "name": "Weißwein", "price": "4.50€", "description": "Glas Weißwein" }
+    ],
+    "cocktails": [
+      { "name": "Mojito", "price": "7.50€", "description": "Klassischer Minz-Cocktail" },
+      { "name": "Aperol Spritz", "price": "7.00€", "description": "Italienischer Sommer-Klassiker" },
+      { "name": "Moscow Mule", "price": "8.00€", "description": "Vodka, Ginger Beer, Limette" }
+    ],
+    "spirits": [
+      { "name": "Vodka", "price": "5.00€", "description": "Premium Vodka" },
+      { "name": "Whiskey", "price": "6.00€", "description": "Single Malt" },
+      { "name": "Gin", "price": "5.50€", "description": "Craft Gin" }
+    ],
+    "soft_drinks": [
+      { "name": "Cola", "price": "2.50€", "description": "0.3L" },
+      { "name": "Saft", "price": "2.50€", "description": "Verschiedene Sorten" },
+      { "name": "Wasser", "price": "2.00€", "description": "Still oder sprudelnd" }
+    ]
+  },
+  "food": {
+    "snacks": [
+      { "name": "Chips", "price": "2.50€", "description": "Verschiedene Sorten" },
+      { "name": "Nüsse Mix", "price": "3.00€", "description": "Gesalzene Nüsse" },
+      { "name": "Oliven", "price": "3.50€", "description": "Marinierte Oliven" }
+    ],
+    "light_bites": [
+      { "name": "Bruschetta", "price": "5.50€", "description": "Mit Tomaten und Basilikum" },
+      { "name": "Käseplatte", "price": "8.00€", "description": "Auswahl an Käsesorten" },
+      { "name": "Brezeln", "price": "3.50€", "description": "Frische Laugenbrezel" }
+    ]
+  },
+  "specials": {
+    "happy_hour": {
+      "time": "17:00 - 19:00",
+      "description": "Alle Cocktails -20%"
+    }
+  }
+}
